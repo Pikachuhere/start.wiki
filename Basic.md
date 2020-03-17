@@ -81,6 +81,5 @@ Practice[^1]
 
 ***
 ## 8. Image
-
-<img src="E:\C盘转移\Desktop\Typora\photo\Ui.jpg" style="zoom:67%;" />
+Blank
 
